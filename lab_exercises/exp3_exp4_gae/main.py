@@ -42,7 +42,7 @@ def info():
         "app_name": "GAE Hello World Cloud Demo",
         "platform": "Google App Engine (Python 3.9 Runtime)",
         "status": "Healthy",
-        "author": "Cloud Computing Student"
+        "author": "IT23731 Cloud and Big Data Architecture Student"
     })
 
 @app.route("/health")

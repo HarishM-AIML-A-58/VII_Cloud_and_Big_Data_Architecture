@@ -13,7 +13,7 @@ void perform_cloud_simulation() {
 
 int main() {
     printf("=========================================\n");
-    printf(" Hello, Virtual Cloud Computing World!   \n");
+    printf(" Hello, IT23731 Cloud & Big Data World! \n");
     printf(" Experiment 2: C Execution in Linux VM  \n");
     printf("=========================================\n");
     

@@ -1,4 +1,4 @@
-# ☁️ Cloud Computing and Enablers Laboratory — Official Record (R2023)
+# ☁️ IT23731 Cloud and Big Data Architecture Laboratory — Official Record (R2023)
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 | **Register Number** | **231501058** |
 | **Degree & Branch** | **B.Tech. Artificial Intelligence and Machine Learning** |
 | **Year / Semester** | **IV Year / VII Semester** |
-| **Course Code & Title** | **Cloud Computing and Enablers Laboratory (R2023)** |
+| **Course Code & Title** | **IT23731 Cloud and Big Data Architecture Laboratory (R2023)** |
 | **Academic Year** | **2026 – 2027** |
 
 ---
@@ -29,7 +29,7 @@
 
 The complete, publication-ready academic lab record compiled into a single document is available in this repository:
 
-📌 **[Cloud_Computing_Lab_Record.pdf](Cloud_Computing_Lab_Record.pdf)**
+📌 **[IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf](IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf)**
 
 ---
 
@@ -55,14 +55,14 @@ The complete, publication-ready academic lab record compiled into a single docum
 
 ```
 Cloud-Project/
-├── Cloud_Computing_Lab_Record.pdf   # Official Compiled Academic PDF Record
-├── README.md                        # Official GitHub Repository README
-├── .gitignore                       # Clean Git Exclusions File
-├── rec_purple_logo.png              # REC Header Logo (PNG)
-├── rec_logo_official.png            # Official REC Logo Image
-├── rec_logo_official.svg            # REC Vector Graphic Logo
-├── rec_logo.png                     # Standard REC Logo
-└── lab_exercises/                   # Lab Source Codes & Automation Scripts
+├── IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf   # Official Compiled Academic PDF Record
+├── README.md                                                 # Official GitHub Repository README
+├── .gitignore                                                # Clean Git Exclusions File
+├── rec_purple_logo.png                                       # REC Header Logo (PNG)
+├── rec_logo_official.png                                     # Official REC Logo Image
+├── rec_logo_official.svg                                     # REC Vector Graphic Logo
+├── rec_logo.png                                              # Standard REC Logo
+└── lab_exercises/                                            # Lab Source Codes & Automation Scripts
     ├── exp2_c_program/
     │   └── hello.c                  # GCC C Execution Example
     ├── exp3_exp4_gae/
@@ -114,7 +114,7 @@ Cloud-Project/
   python lab_exercises/exp5_minio/minio_simulator.py
   ```
 
-### **Experiment 5B: CloudSim VM Scheduling Algorithm**
+### **Experiment 5B: CloudSim Virtual Machine Scheduling Algorithm**
 - **Objective:** Simulate cloud infrastructure, data centers, host resource allocation, and VM scheduling algorithms using CloudSim framework.
 - **Execution:**
   ```bash
@@ -159,7 +159,7 @@ Cloud-Project/
 
 ## 📜 **Bonafide Certificate & Academic Integrity**
 
-> This repository serves as the official digital and physical record repository for the **Cloud Computing and Enablers Laboratory** completed by **M HARISH** (**Reg No: 231501058**), Department of Artificial Intelligence and Machine Learning, Rajalakshmi Engineering College.
+> This repository serves as the official digital and physical record repository for **IT23731 Cloud and Big Data Architecture Laboratory** completed by **M HARISH** (**Reg No: 231501058**), Department of Artificial Intelligence and Machine Learning, Rajalakshmi Engineering College.
 
 ---
 *Maintained by [M HARISH](https://github.com/)*
