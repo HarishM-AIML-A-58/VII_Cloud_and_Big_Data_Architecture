@@ -25,11 +25,24 @@
 
 </div>
 
-## 📄 **Official Lab Record PDF**
+## 📄 **Official Lab Record & Individual PDF Reports**
 
-The complete, publication-ready academic lab record compiled into a single document is available in this repository:
+The official academic lab records for **IT23731 Cloud and Big Data Architecture Laboratory** completed by **M HARISH (Reg No: 231501058)**:
 
-📌 **[IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf](IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf)**
+- 📑 **[Official Standalone Index of Experiments with QR Codes (PDF)](Index_of_Experiments_M_Harish_231501058.pdf)**
+- 📕 **[Complete Consolidated Lab Record (26 Pages PDF)](IT23731_Cloud_and_Big_Data_Architecture_Lab_Record.pdf)**
+
+### 📱 **Individual Experiment Reports (Scannable via QR Code)**
+
+| Exp No. | Experiment Title | Individual PDF Report |
+| :---: | :--- | :---: |
+| **01** | Install VirtualBox and Create Ubuntu Linux Virtual Machine | 📄 [Experiment_1_VirtualBox_Ubuntu.pdf](experiments/Experiment_1_VirtualBox_Ubuntu.pdf) |
+| **02** | Install GCC C Compiler in Linux VM & Execute Simple C Programs | 📄 [Experiment_2_GCC_C_Compiler.pdf](experiments/Experiment_2_GCC_C_Compiler.pdf) |
+| **03** | Google Cloud CLI and App Engine Project Setup | 📄 [Experiment_3_Google_Cloud_CLI.pdf](experiments/Experiment_3_Google_Cloud_CLI.pdf) |
+| **04** | Launching a Flask Web Application Locally | 📄 [Experiment_4_Flask_Web_App.pdf](experiments/Experiment_4_Flask_Web_App.pdf) |
+| **05** | Cloud Object Storage Manager Using Python and MinIO | 📄 [Experiment_5_MinIO_Object_Storage.pdf](experiments/Experiment_5_MinIO_Object_Storage.pdf) |
+| **06** | CloudSim Simulation with Shortest Job First (SJF) Scheduling | 📄 [Experiment_6_CloudSim_SJF_Scheduling.pdf](experiments/Experiment_6_CloudSim_SJF_Scheduling.pdf) |
+| **07** | Procedure to Transfer Files from One Virtual Machine to Another | 📄 [Experiment_7_VM_File_Transfer.pdf](experiments/Experiment_7_VM_File_Transfer.pdf) |
 
 ---
 
