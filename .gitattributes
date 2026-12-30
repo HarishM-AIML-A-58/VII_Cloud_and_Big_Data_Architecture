@@ -1,0 +1,18 @@
+# Windows batch files must keep CRLF endings. CMD can mis-parse labels and
+# goto targets in an LF-only .bat file, which would break the lab runner.
+*.bat text eol=crlf
+
+# Shell scripts run inside Linux guests, so they must stay LF.
+*.sh text eol=lf
+
+# Source files: normalize in the repo, check out with native endings.
+*.py   text
+*.java text
+*.c    text
+*.md   text
+*.yaml text
+*.txt  text
+
+# Keep binaries untouched.
+*.pdf binary
+*.exe binary

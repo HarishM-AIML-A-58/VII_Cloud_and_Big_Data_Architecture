@@ -20,3 +20,7 @@ __pycache__/
 # Temporary & Log files
 *.log
 tmp/
+
+# Windows lab kit build output (compiled classes, venvs, minio.exe,
+# downloaded binaries, generated credentials templates)
+windows_lab/build/
